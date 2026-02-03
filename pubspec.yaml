@@ -1,7 +1,7 @@
 name: app_usage_tracker
 description: "Flutter plugin to retrieve daily Android app usage statistics using native APIs."
 version: 0.0.1
-homepage:
+homepage: https://github.com/shital5/app_usage_tracker
 
 environment:
   sdk: ^3.10.7
