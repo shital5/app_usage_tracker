@@ -1,5 +1,5 @@
 name: app_usage_tracker
-description: "A new Flutter plugin project."
+description: "Flutter plugin to retrieve daily Android app usage statistics using native APIs."
 version: 0.0.1
 homepage:
 
